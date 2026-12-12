@@ -1,0 +1,44 @@
+# Java and build outputs
+*.class
+*.jar
+bin/
+build/
+target/
+out/
+
+# IDE metadata
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+
+# Arduino build outputs
+*.hex
+*.elf
+*.eep
+*.o
+*.d
+
+# Local data and logs
+leaderboard.txt
+scores.txt
+*.log
+
+# OS and temporary files
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
