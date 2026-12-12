@@ -4,7 +4,7 @@ A tabletop arcade game built for Computer Systems Engineering Lab (COE421L) at t
 
 ## My contribution
 
-I worked on hardware development, cabinet design and assembly as part of a four-person engineering team.
+I worked on hardware development, "Steady Sweep" and "Pause and Sweep" code, cabinet design and assembly as part of a four-person engineering team.
 
 ## Gameplay
 
