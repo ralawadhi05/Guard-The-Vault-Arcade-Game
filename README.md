@@ -1,16 +1,16 @@
 # Guard the Vault Arcade Game
 
-A tabletop arcade game built for Computer Systems Engineering Lab (COE421L) at the American University of Sharjah, Fall 2026. The project combines a Java desktop game, an embedded controller and a custom arcade cabinet.
+A custom tabletop arcade system built for Computer Systems Engineering Lab (COE421L) at the American University of Sharjah, Fall 2026. The project combines a Java desktop game, an embedded controller and a custom arcade cabinet.
 
 ## Project Gallery
 
 ![Completed Guard the Vault arcade machine](images/arcade%20game.jpg)
 
-*The completed tabletop arcade cabinet with custom artwork, integrated display, joystick and push-button controls.*
+*The completed tabletop arcade cabinet with custom artwork, integrated display and physical game controls.*
 
 ## My contribution
 
-I worked on hardware development, "Steady Sweep" and "Pause and Sweep" code, cabinet design and assembly as part of a four-person engineering team.
+I contributed to hardware integration, cabinet design and assembly, and the Java implementations of the Steady Sweep and Pause and Sweep security-beam behaviors within a four-person engineering team.
 
 ## Gameplay
 
@@ -40,7 +40,7 @@ Controller → wired serial or XBee link → Java serial reader → game logic �
 4. Update the serial port constant in `ArduinoInput.java` to match your local receiver or controller port. Close other serial monitors before running the game.
 5. Run `guardthevault.Main`. Use the physical controller for gameplay.
 
-The build and hardware were not independently retested for this portfolio.
+The original hardware demonstration and team playtests provide project context; local execution requires the serial hardware and Java dependency described above.
 
 ## Credits
 
