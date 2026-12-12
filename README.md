@@ -48,4 +48,3 @@ Team: Ahmed Almash, Rashed Alduwaihy, Rouda Alawadhi and Haleema Saud.
 
 The team reported successful controller integration and positive student playtests. Generative AI tools were used to assist with serial troubleshooting and Java revisions, as documented in the original report.
 
-This is a group academic project. Confirm team and university permission before redistributing the source publicly; no new open-source license is asserted here.
