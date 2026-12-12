@@ -2,6 +2,12 @@
 
 A tabletop arcade game built for Computer Systems Engineering Lab (COE421L) at the American University of Sharjah, Fall 2026. The project combines a Java desktop game, an embedded controller and a custom arcade cabinet.
 
+## Project Gallery
+
+![Completed Guard the Vault arcade machine](images/arcade%20game.jpg)
+
+*The completed tabletop arcade cabinet with custom artwork, integrated display, joystick and push-button controls.*
+
 ## My contribution
 
 I worked on hardware development, "Steady Sweep" and "Pause and Sweep" code, cabinet design and assembly as part of a four-person engineering team.
@@ -22,6 +28,7 @@ Controller → wired serial or XBee link → Java serial reader → game logic �
 
 ## Repository layout
 
+- `images/`: Completed arcade machine photograph.
 - `src/guardthevault/`: Java source files.
 - `controller/GuardTheVAultController/`: Arduino sketch.
 
